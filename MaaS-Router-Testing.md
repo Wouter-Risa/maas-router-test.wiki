@@ -44,6 +44,6 @@ For the start location a random departure date and time is selected within the l
 ![Noising](https://github.com/Wouter-Risa/maas-router-test/blob/main/Noising.png)
 
 ## Data generation example
-A testset generated with the settings illustrated in the below screenshot yielded [this] log output. If necessary contact [Wouter Priem](mailto:wouter.priem@acceptinstitute.eu) for an explanation of this logfile, or conversion into .csv or different file format. It is also possible to generate different data on request.
+A testset generated with the settings illustrated in the below screenshot yielded [this](https://github.com/Wouter-Risa/maas-router-test/blob/main/Router_Testapp_Log_Example.zip) log output. If necessary contact [Wouter Priem](mailto:wouter.priem@acceptinstitute.eu) for an explanation of this logfile, or conversion into .csv or different file format. It is also possible to generate different data on request.
 
 ![Example testdata](https://github.com/Wouter-Risa/maas-router-test/blob/main/Screenshot%20testapp%20example.png)
